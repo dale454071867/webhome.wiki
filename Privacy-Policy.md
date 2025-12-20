@@ -20,6 +20,7 @@ VIP benefits do not affect game fairness or competitive balance.
 	•	Subscription Type: Auto-Renewable VIP Subscription
 	•	Subscription Duration: 1 Year
 	•	Subscription Price: $2.99 per year
+                Contact Us: gaewr12321@gmail.com
 
 Prices may vary by region and are subject to the price shown in the App Store at the time of purchase.
 
