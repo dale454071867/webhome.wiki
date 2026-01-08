@@ -3,6 +3,12 @@ VIP Subscription Agreement
 
 Welcome to this game (the “Game”). Please read this VIP Subscription Agreement carefully before purchasing the VIP service. By tapping “Subscribe”, “Purchase”, or using the VIP service, you agree to the terms of this Agreement.
 
+
+Subscription Price and Duration
+	•	Subscription Type: Auto-Renewable VIP Subscription
+	•	Subscription Duration: 1 Month
+	•	Subscription Price: $2.99 per year
+                Contact Us: gaewr12321@gmail.com
 ⸻
 
 1. VIP Service Description
@@ -16,11 +22,6 @@ VIP benefits do not affect game fairness or competitive balance.
 
 ⸻
 
-2. Subscription Price and Duration
-	•	Subscription Type: Auto-Renewable VIP Subscription
-	•	Subscription Duration: 1 Year
-	•	Subscription Price: $2.99 per year
-                Contact Us: gaewr12321@gmail.com
 
 Prices may vary by region and are subject to the price shown in the App Store at the time of purchase.
 
