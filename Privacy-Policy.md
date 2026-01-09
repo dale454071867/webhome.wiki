@@ -1,0 +1,53 @@
+VIP Subscription Agreement
+
+Welcome to this game (the “Game”). Please read this VIP Subscription Agreement carefully before purchasing the VIP service. By tapping “Subscribe”, “Purchase”, or using the VIP service, you agree to the terms of this Agreement.
+
+Subscription Price and Duration • Subscription Type: Auto-Renewable VIP Subscription • Subscription Duration: 1 Month • Subscription Price: $2.99 per year Contact Us: [gaewr12321@gmail.com](mailto:gaewr12321@gmail.com) ⸻
+
+VIP Service Description
+The VIP service is a paid membership offered by the Game. During the valid subscription period, VIP members are entitled to the following benefits: • Remove all advertisements for a smooth and uninterrupted gameplay experience • Access to enhanced user experience features • Other VIP benefits as displayed in the Game
+
+VIP benefits do not affect game fairness or competitive balance.
+
+⸻
+
+Prices may vary by region and are subject to the price shown in the App Store at the time of purchase.
+
+⸻
+
+Auto-Renewal Terms
+This is an auto-renewable subscription.
+The subscription will automatically renew unless canceled at least 24 hours before the end of the current subscription period.
+The renewal fee will be charged to your Apple ID account within 24 hours prior to the end of the current period.
+Upon successful renewal, the subscription period will be extended by one additional year.
+⸻
+
+Managing and Canceling Subscriptions
+You can manage or cancel your subscription at any time through your Apple ID settings: 1. Open Settings on your iOS device 2. Tap your Apple ID 3. Select Subscriptions 4. Choose the VIP subscription for this Game and cancel it
+
+Canceling the subscription will stop future renewals. The current subscription period will remain active until it expires.
+
+⸻
+
+Refund Policy
+All payments are processed by Apple App Store. Refund requests are subject to Apple’s refund policy and must be submitted through the App Store. The Game does not have the authority to issue refunds directly.
+
+⸻
+
+Changes and Termination
+The Game reserves the right to modify or adjust the VIP service in accordance with applicable laws and operational requirements.
+Significant changes will be communicated within the Game.
+If you do not agree to the modified terms, you may discontinue the use of the VIP service.
+⸻
+
+Contact Information
+If you have any questions or issues regarding the VIP service, please contact us through the support options provided in the Game.
+
+⸻
+
+Governing Law
+This Agreement shall be governed by and construed in accordance with applicable laws and regulations.
+
+⸻
+
+Important Notice • The VIP service is an auto-renewable subscription. Please confirm your purchase carefully. • By completing the purchase, you acknowledge that you have read and agreed to this Agreement and Apple’s subscription terms.
