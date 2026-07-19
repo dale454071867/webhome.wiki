@@ -1,13 +1,13 @@
 VIP Subscription Agreement
 
-Welcome to this game (the “Game”). Please read this VIP Subscription Agreement carefully before purchasing the VIP service. By tapping “Subscribe”, “Purchase”, or using the VIP service, you agree to the terms of this Agreement.
+Welcome to this APP (the “APP”). Please read this VIP Subscription Agreement carefully before purchasing the VIP service. By tapping “Subscribe”, “Purchase”, or using the VIP service, you agree to the terms of this Agreement.
 
 Subscription Price and Duration • Subscription Type: Auto-Renewable VIP Subscription • Subscription Duration: 1 Month • Subscription Price: $2.99 per year Contact Us: [gaewr12321@gmail.com](mailto:gaewr12321@gmail.com) ⸻
 
 VIP Service Description
-The VIP service is a paid membership offered by the Game. During the valid subscription period, VIP members are entitled to the following benefits: • Remove all advertisements for a smooth and uninterrupted gameplay experience • Access to enhanced user experience features • Other VIP benefits as displayed in the Game
+The VIP service is a paid membership offered by the APP. During the valid subscription period, VIP members are entitled to the following benefits: • Remove all advertisements for a smooth and uninterrupted appplay experience • Access to enhanced user experience features • Other VIP benefits as displayed in the App
 
-VIP benefits do not affect game fairness or competitive balance.
+VIP benefits do not affect app fairness or competitive balance.
 
 ⸻
 
@@ -23,25 +23,25 @@ Upon successful renewal, the subscription period will be extended by one additio
 ⸻
 
 Managing and Canceling Subscriptions
-You can manage or cancel your subscription at any time through your Apple ID settings: 1. Open Settings on your iOS device 2. Tap your Apple ID 3. Select Subscriptions 4. Choose the VIP subscription for this Game and cancel it
+You can manage or cancel your subscription at any time through your Apple ID settings: 1. Open Settings on your iOS device 2. Tap your Apple ID 3. Select Subscriptions 4. Choose the VIP subscription for this app and cancel it
 
 Canceling the subscription will stop future renewals. The current subscription period will remain active until it expires.
 
 ⸻
 
 Refund Policy
-All payments are processed by Apple App Store. Refund requests are subject to Apple’s refund policy and must be submitted through the App Store. The Game does not have the authority to issue refunds directly.
+All payments are processed by Apple App Store. Refund requests are subject to Apple’s refund policy and must be submitted through the App Store. The app does not have the authority to issue refunds directly.
 
 ⸻
 
 Changes and Termination
-The Game reserves the right to modify or adjust the VIP service in accordance with applicable laws and operational requirements.
-Significant changes will be communicated within the Game.
+The app reserves the right to modify or adjust the VIP service in accordance with applicable laws and operational requirements.
+Significant changes will be communicated within the app.
 If you do not agree to the modified terms, you may discontinue the use of the VIP service.
 ⸻
 
 Contact Information
-If you have any questions or issues regarding the VIP service, please contact us through the support options provided in the Game.
+If you have any questions or issues regarding the VIP service, please contact us through the support options provided in the app.
 
 ⸻
 
